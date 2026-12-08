@@ -1,0 +1,5 @@
+feature_set,MAE,RMSE,R2,MAPE_%
+report's 17 (no current CPU),3.9153,5.3621,0.9006,13.5874
+all 18,3.444,4.8609,0.9183,11.804
+18 without active_tasks,3.4449,4.861,0.9183,11.7987
+report's 17 without active_tasks,4.299,5.7747,0.8847,14.991

@@ -1,0 +1,13 @@
+policy,comparison,buffer_pts,violation_%,idle_pts,shortfall_pts
+Reactive,1% violations,15.103,0.992,15.18,0.104
+Predictive (Gradient Boosting),1% violations,15.946,0.992,15.563,0.101
+Predictive (ANN),1% violations,16.416,0.992,15.933,0.1
+Reactive,10% violations,7.498,9.984,7.843,0.373
+Predictive (Gradient Boosting),10% violations,5.629,9.984,5.513,0.369
+Predictive (ANN),10% violations,5.669,9.984,5.469,0.382
+Reactive,5% violations,9.445,4.992,9.65,0.233
+Predictive (Gradient Boosting),5% violations,7.144,4.992,6.919,0.259
+Predictive (ANN),5% violations,7.371,4.992,7.047,0.258
+Reactive,same 10-point buffer,10.0,4.093,10.18,0.208
+Predictive (Gradient Boosting),same 10-point buffer,10.0,1.829,9.688,0.172
+Predictive (ANN),same 10-point buffer,10.0,1.783,9.595,0.177

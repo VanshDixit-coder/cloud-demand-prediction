@@ -1,0 +1,37 @@
+bursts,mode,target_%,policy,violation_%,idle_pts
+False,matched,1,Predictive (ANN),0.992,9.057
+False,matched,1,Predictive (Gradient Boosting),0.992,9.131
+False,matched,1,Reactive,0.992,11.926
+False,matched,5,Predictive (ANN),4.992,6.483
+False,matched,5,Predictive (Gradient Boosting),4.992,6.503
+False,matched,5,Reactive,4.992,8.857
+False,matched,10,Predictive (ANN),9.984,5.155
+False,matched,10,Predictive (Gradient Boosting),9.984,5.178
+False,matched,10,Reactive,9.984,7.224
+False,planned,1,Predictive (ANN),1.113,8.973
+False,planned,1,Predictive (Gradient Boosting),1.095,9.002
+False,planned,1,Reactive,1.011,11.886
+False,planned,5,Predictive (ANN),5.476,6.325
+False,planned,5,Predictive (Gradient Boosting),5.377,6.387
+False,planned,5,Reactive,5.389,8.687
+False,planned,10,Predictive (ANN),10.784,4.998
+False,planned,10,Predictive (Gradient Boosting),10.598,5.054
+False,planned,10,Reactive,10.682,7.049
+True,matched,1,Predictive (ANN),0.992,14.379
+True,matched,1,Predictive (Gradient Boosting),0.992,14.907
+True,matched,1,Reactive,0.992,15.607
+True,matched,5,Predictive (ANN),4.992,6.91
+True,matched,5,Predictive (Gradient Boosting),4.992,6.952
+True,matched,5,Reactive,4.992,9.455
+True,matched,10,Predictive (ANN),9.984,5.377
+True,matched,10,Predictive (Gradient Boosting),9.984,5.431
+True,matched,10,Reactive,9.984,7.642
+True,planned,1,Predictive (ANN),1.073,13.434
+True,planned,1,Predictive (Gradient Boosting),1.104,13.195
+True,planned,1,Reactive,1.064,15.172
+True,planned,5,Predictive (ANN),5.606,6.692
+True,planned,5,Predictive (Gradient Boosting),5.448,6.767
+True,planned,5,Reactive,5.305,9.315
+True,planned,10,Predictive (ANN),11.079,5.182
+True,planned,10,Predictive (Gradient Boosting),10.685,5.272
+True,planned,10,Reactive,10.741,7.438
